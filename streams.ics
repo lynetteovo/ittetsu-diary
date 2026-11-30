@@ -26,23 +26,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b9lb7C9MhzU@ittetsu-diary
-DTSTAMP:20261130T100000Z
-DTSTART:20261130T100000Z
-DTEND:20261130T120000Z
+DTSTAMP:20261130T095108Z
+DTSTART:20261130T095108Z
+DTEND:20261130T110557Z
 SUMMARY:🤝 Google Play 大感謝祭 開催記念！える × オリバー
  ・エバンス × 佐伯イッテツが挑戦！限定グッズ大放出
  チャレンジ｜Google Play / Google Play Japan 公式アカウント
 URL:https://www.youtube.com/watch?v=b9lb7C9MhzU
 DESCRIPTION:🎮 モンスターストライク\nhttps://www.youtube.com/wa
  tch?v=b9lb7C9MhzU
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT10M
-DESCRIPTION:🤝 Google Play 大感謝祭 開催記念！える × オリ
- バー・エバンス × 佐伯イッテツが挑戦！限定グッズ大
- 放出チャレンジ｜Google Play / Google Play Japan 公式アカウン
- ト
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:MggAFoDtS00@ittetsu-diary
@@ -518,15 +510,5 @@ DTEND:20261003T125030Z
 SUMMARY:🎮 【Dressmaker】帽子屋超えて仕立て屋
 URL:https://www.youtube.com/watch?v=3Gtd1W33CBM
 DESCRIPTION:🎮 Dressmaker\nhttps://www.youtube.com/watch?v=3Gtd1W33CBM
-END:VEVENT
-BEGIN:VEVENT
-UID:AXNU80gPCzw@ittetsu-diary
-DTSTAMP:20261001T112857Z
-DTSTART:20261001T112857Z
-DTEND:20261001T132314Z
-SUMMARY:🎮 【手積み麻雀】趣がいいんだよね趣が趣が
-URL:https://www.youtube.com/watch?v=AXNU80gPCzw
-DESCRIPTION:🎮 手積み麻雀\nhttps://www.youtube.com/watch?v=AXNU80gPC
- zw
 END:VEVENT
 END:VCALENDAR
