@@ -25,6 +25,26 @@ DESCRIPTION:🐈‍⬛ 【誕生日配信】佐伯イッテツは生まれ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:b9lb7C9MhzU@ittetsu-diary
+DTSTAMP:20261130T100000Z
+DTSTART:20261130T100000Z
+DTEND:20261130T120000Z
+SUMMARY:🤝 Google Play 大感謝祭 開催記念！える × オリバー
+ ・エバンス × 佐伯イッテツが挑戦！限定グッズ大放出
+ チャレンジ｜Google Play / Google Play Japan 公式アカウント
+URL:https://www.youtube.com/watch?v=b9lb7C9MhzU
+DESCRIPTION:🎮 モンスターストライク\nhttps://www.youtube.com/wa
+ tch?v=b9lb7C9MhzU
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:🤝 Google Play 大感謝祭 開催記念！える × オリ
+ バー・エバンス × 佐伯イッテツが挑戦！限定グッズ大
+ 放出チャレンジ｜Google Play / Google Play Japan 公式アカウン
+ ト
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:MggAFoDtS00@ittetsu-diary
 DTSTAMP:20261129T100011Z
 DTSTART:20261129T100011Z
