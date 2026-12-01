@@ -1,5 +1,5 @@
-{"updated":"2026-11-30T14:20:53.708Z","subs":{"unit":1000,"count":415000,"floor":415,"milestones":[{"n":413,"at":"2026-11-11T01:37:47.079Z"},{"n":414,"at":"2026-11-20T07:21:58.266Z"},{"n":415,"at":"2026-11-29T15:38:04.029Z"}]},"items":[
-{"id":"lLggTjnRo8c","start":"2026-12-01T11:00:00Z","end":"","status":"upcoming","title":"【誕生日配信】佐伯イッテツは生まれた！","type":"event","collab":"","sk":"","ch":""},
+{"updated":"2026-12-01T23:32:38.768Z","subs":{"unit":1000,"count":415000,"floor":415,"milestones":[{"n":413,"at":"2026-11-11T01:37:47.079Z"},{"n":414,"at":"2026-11-20T07:21:58.266Z"},{"n":415,"at":"2026-11-29T15:38:04.029Z"}]},"items":[
+{"id":"lLggTjnRo8c","start":"2026-12-01T10:59:09Z","end":"2026-12-01T11:46:52Z","status":"none","title":"【誕生日配信】佐伯イッテツは生まれた！","type":"event","collab":"","sk":"","ch":""},
 {"id":"b9lb7C9MhzU","start":"2026-11-30T09:51:08Z","end":"2026-11-30T11:05:57Z","status":"none","title":"Google Play 大感謝祭 開催記念！える × オリバー・エバンス × 佐伯イッテツが挑戦！限定グッズ大放出チャレンジ｜Google Play","type":"collab","game":"モンスターストライク","collab":"Google Play Japan 公式アカウント","sk":"","ch":"Google Play Japan 公式アカウント","ext":1},
 {"id":"MggAFoDtS00","start":"2026-11-29T10:00:11Z","end":"2026-11-29T10:05:19Z","status":"none","title":"【歌ってみた】ココロオドル/nobodyknows+","type":"collab","collab":"叢雲カゲツ","sk":"","ch":"叢雲カゲツ","ext":1},
 {"id":"-qkqxYq6EpA","start":"2026-11-28T12:04:20Z","end":"2026-11-28T14:13:52Z","status":"none","title":"【APEXコラボ】告知を担いでトリオで行くチャンピオン旅！ ※佐伯支店","type":"collab","collab":"叢雲カゲツ / 宇佐美リト","sk":"","ch":""},
@@ -71,6 +71,5 @@
 {"id":"HcHLw0wfwk4","start":"2026-09-07T10:45:09Z","end":"2026-09-07T14:33:36Z","status":"none","title":"【Scritchy Scratchy】十円持って挑むは宝くじ","type":"game_single","game":"Scritchy Scratchy","collab":"","sk":"","ch":""},
 {"id":"WIltRWndMMs","start":"2026-09-05T16:26:47Z","end":"2026-09-05T18:53:54Z","status":"none","title":"2世紀ぶりに酒を飲む","type":"zatsudan","collab":"","sk":"","ch":""},
 {"id":"FxQssPOlbpU","start":"2026-09-04T10:30:11Z","end":"2026-09-04T16:32:30Z","status":"none","title":"【アバタール・チューナー PART03】悪魔を喰い散らかしたいんだよぉーーーー※ネタバレ注意","type":"game_series","game":"DIGITAL DEVIL SAGA ～アバタール・チューナー","collab":"","sk":"アバタール チューナー","ch":""},
-{"id":"yDkeInXv7e4","start":"2026-09-03T12:39:55Z","end":"2026-09-03T13:49:50Z","status":"none","title":"【飲食雑談】俺だって食いたい","type":"zatsudan","collab":"","sk":"","ch":""},
-{"id":"9r1oCCivvbQ","start":"2026-09-02T10:58:17Z","end":"2026-09-02T14:20:51Z","status":"none","title":"【アバタール・チューナー PART02】夏の喰い散らかし祭り※ネタバレ注意","type":"game_series","game":"DIGITAL DEVIL SAGA ～アバタール・チューナー","collab":"","sk":"アバタール チューナー","ch":""}
+{"id":"yDkeInXv7e4","start":"2026-09-03T12:39:55Z","end":"2026-09-03T13:49:50Z","status":"none","title":"【飲食雑談】俺だって食いたい","type":"zatsudan","collab":"","sk":"","ch":""}
 ]}
