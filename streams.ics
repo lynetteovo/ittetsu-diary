@@ -31,6 +31,16 @@ DESCRIPTION:🎮 モンスターストライク\nhttps://www.youtube.com/wa
  tch?v=b9lb7C9MhzU
 END:VEVENT
 BEGIN:VEVENT
+UID:5hntALPeMBo@ittetsu-diary
+DTSTAMP:20261129T105511Z
+DTSTART:20261129T105511Z
+DTEND:20261129T120013Z
+SUMMARY:🤝 私利私欲企画を掴み取れ！チーム対抗なない
+ ろバトル！【無料パート】 / にじさんじ
+URL:https://www.youtube.com/watch?v=5hntALPeMBo
+DESCRIPTION:https://www.youtube.com/watch?v=5hntALPeMBo
+END:VEVENT
+BEGIN:VEVENT
 UID:MggAFoDtS00@ittetsu-diary
 DTSTAMP:20261129T100011Z
 DTSTART:20261129T100011Z
@@ -495,14 +505,5 @@ SUMMARY:🕹️ 【STREET FIGHTER 6 】れんしゅう
 URL:https://www.youtube.com/watch?v=kR3E4vilWWM
 DESCRIPTION:🎮 ストリートファイター6\nhttps://www.youtube.com/w
  atch?v=kR3E4vilWWM
-END:VEVENT
-BEGIN:VEVENT
-UID:3Gtd1W33CBM@ittetsu-diary
-DTSTAMP:20261003T100011Z
-DTSTART:20261003T100011Z
-DTEND:20261003T125030Z
-SUMMARY:🎮 【Dressmaker】帽子屋超えて仕立て屋
-URL:https://www.youtube.com/watch?v=3Gtd1W33CBM
-DESCRIPTION:🎮 Dressmaker\nhttps://www.youtube.com/watch?v=3Gtd1W33CBM
 END:VEVENT
 END:VCALENDAR
