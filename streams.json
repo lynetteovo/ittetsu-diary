@@ -1,4 +1,5 @@
-{"updated":"2026-12-02T18:27:51.648Z","subs":{"unit":1000,"count":416000,"floor":416,"milestones":[{"n":413,"at":"2026-11-11T01:37:47.079Z"},{"n":414,"at":"2026-11-20T07:21:58.266Z"},{"n":415,"at":"2026-11-29T15:38:04.029Z"},{"n":416,"at":"2026-12-02T18:27:51.648Z"}]},"items":[
+{"updated":"2026-12-03T14:58:39.073Z","subs":{"unit":1000,"count":416000,"floor":416,"milestones":[{"n":413,"at":"2026-11-11T01:37:47.079Z"},{"n":414,"at":"2026-11-20T07:21:58.266Z"},{"n":415,"at":"2026-11-29T15:38:04.029Z"},{"n":416,"at":"2026-12-02T18:27:51.648Z"}]},"items":[
+{"id":"ARHZRyXeLf8","start":"2026-12-03T05:29:48Z","end":"2026-12-03T07:20:49Z","status":"none","title":"平 ←あまりにも横スクの鉄筋の足場","type":"zatsudan","collab":"","sk":"","ch":""},
 {"id":"lLggTjnRo8c","start":"2026-12-01T10:59:09Z","end":"2026-12-01T11:46:52Z","status":"none","title":"【誕生日配信】佐伯イッテツは生まれた！","type":"event","collab":"","sk":"","ch":""},
 {"id":"b9lb7C9MhzU","start":"2026-11-30T09:51:08Z","end":"2026-11-30T11:05:57Z","status":"none","title":"Google Play 大感謝祭 開催記念！える × オリバー・エバンス × 佐伯イッテツが挑戦！限定グッズ大放出チャレンジ｜Google Play","type":"collab","game":"モンスターストライク","collab":"Google Play Japan 公式アカウント","sk":"","ch":"Google Play Japan 公式アカウント","ext":1},
 {"id":"5hntALPeMBo","start":"2026-11-29T10:55:11Z","end":"2026-11-29T12:00:13Z","status":"none","title":"私利私欲企画を掴み取れ！チーム対抗なないろバトル！【無料パート】","type":"collab","collab":"にじさんじ","sk":"","ch":"にじさんじ","ext":1},
@@ -70,6 +71,5 @@
 {"id":"Gis_bCsTG8g","start":"2026-09-10T10:59:33Z","end":"2026-09-10T17:30:41Z","status":"none","title":"【アバタール・チューナー PART04】やさっしくミートボールを転がし入れろ！※ネタバレ注意","type":"game_series","game":"DIGITAL DEVIL SAGA ～アバタール・チューナー","collab":"","sk":"アバタール チューナー","ch":""},
 {"id":"aJKqNn2Oji4","start":"2026-09-09T12:00:06Z","end":"2026-09-09T12:14:48Z","status":"none","title":"【#放課後オリエンス 】ろくろ初体験！：後編","type":"collab","collab":"Oriens","sk":"","ch":"Oriens"},
 {"id":"HcHLw0wfwk4","start":"2026-09-07T10:45:09Z","end":"2026-09-07T14:33:36Z","status":"none","title":"【Scritchy Scratchy】十円持って挑むは宝くじ","type":"game_single","game":"Scritchy Scratchy","collab":"","sk":"","ch":""},
-{"id":"WIltRWndMMs","start":"2026-09-05T16:26:47Z","end":"2026-09-05T18:53:54Z","status":"none","title":"2世紀ぶりに酒を飲む","type":"zatsudan","collab":"","sk":"","ch":""},
-{"id":"FxQssPOlbpU","start":"2026-09-04T10:30:11Z","end":"2026-09-04T16:32:30Z","status":"none","title":"【アバタール・チューナー PART03】悪魔を喰い散らかしたいんだよぉーーーー※ネタバレ注意","type":"game_series","game":"DIGITAL DEVIL SAGA ～アバタール・チューナー","collab":"","sk":"アバタール チューナー","ch":""}
+{"id":"WIltRWndMMs","start":"2026-09-05T16:26:47Z","end":"2026-09-05T18:53:54Z","status":"none","title":"2世紀ぶりに酒を飲む","type":"zatsudan","collab":"","sk":"","ch":""}
 ]}

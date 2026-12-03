@@ -9,6 +9,15 @@ X-APPLE-CALENDAR-COLOR:#8C4664
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 BEGIN:VEVENT
+UID:ARHZRyXeLf8@ittetsu-diary
+DTSTAMP:20261203T052948Z
+DTSTART:20261203T052948Z
+DTEND:20261203T072049Z
+SUMMARY:💬 平 ←あまりにも横スクの鉄筋の足場
+URL:https://www.youtube.com/watch?v=ARHZRyXeLf8
+DESCRIPTION:https://www.youtube.com/watch?v=ARHZRyXeLf8
+END:VEVENT
+BEGIN:VEVENT
 UID:lLggTjnRo8c@ittetsu-diary
 DTSTAMP:20261201T105909Z
 DTSTART:20261201T105909Z
@@ -484,16 +493,5 @@ SUMMARY:🤝 同期に好きなゲームをオススメしたい！ / 宇
  佐美リト
 URL:https://www.youtube.com/watch?v=zTOp6ffRvco
 DESCRIPTION:https://www.youtube.com/watch?v=zTOp6ffRvco
-END:VEVENT
-BEGIN:VEVENT
-UID:r-ShqYx-Zmc@ittetsu-diary
-DTSTAMP:20261004T110042Z
-DTSTART:20261004T110042Z
-DTEND:20261004T143024Z
-SUMMARY:🕹️ 【アバタール・チューナー PART08】本編再始
- 動だ…な！ ※ネタバレ注意
-URL:https://www.youtube.com/watch?v=r-ShqYx-Zmc
-DESCRIPTION:🎮 DIGITAL DEVIL SAGA ～アバタール・チューナー\nh
- ttps://www.youtube.com/watch?v=r-ShqYx-Zmc
 END:VEVENT
 END:VCALENDAR
