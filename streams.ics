@@ -496,13 +496,4 @@ SUMMARY:💬 マジで深夜にタバコを吸うだけ
 URL:https://www.youtube.com/watch?v=LsVCt5ycLy0
 DESCRIPTION:https://www.youtube.com/watch?v=LsVCt5ycLy0
 END:VEVENT
-BEGIN:VEVENT
-UID:ay9bt4V5Vzo@ittetsu-diary
-DTSTAMP:20261007T175818Z
-DTSTART:20261007T175818Z
-DTEND:20261007T203152Z
-SUMMARY:💬 深夜にタバコを吸うだけ
-URL:https://www.youtube.com/watch?v=ay9bt4V5Vzo
-DESCRIPTION:https://www.youtube.com/watch?v=ay9bt4V5Vzo
-END:VEVENT
 END:VCALENDAR
