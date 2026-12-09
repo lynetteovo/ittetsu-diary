@@ -9,6 +9,16 @@ X-APPLE-CALENDAR-COLOR:#8C4664
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 BEGIN:VEVENT
+UID:um-N2m62J3g@ittetsu-diary
+DTSTAMP:20261209T142743Z
+DTSTART:20261209T142743Z
+DTEND:20261209T162743Z
+SUMMARY:🔴 【Capcom Fighting Collection】ゆる★セイ
+URL:https://www.youtube.com/watch?v=um-N2m62J3g
+DESCRIPTION:🎮 カプコン ファイティング コレクション\nhtt
+ ps://www.youtube.com/watch?v=um-N2m62J3g
+END:VEVENT
+BEGIN:VEVENT
 UID:HeOeVvRndag@ittetsu-diary
 DTSTAMP:20261208T131353Z
 DTSTART:20261208T131353Z
@@ -506,14 +516,5 @@ SUMMARY:🎮 【タンポポは耐える。】ダンデライオンのラ
 URL:https://www.youtube.com/watch?v=IBXtxc9Jdr4
 DESCRIPTION:🎮 タンポポは耐える。\nhttps://www.youtube.com/watch
  ?v=IBXtxc9Jdr4
-END:VEVENT
-BEGIN:VEVENT
-UID:LsVCt5ycLy0@ittetsu-diary
-DTSTAMP:20261010T142853Z
-DTSTART:20261010T142853Z
-DTEND:20261010T144950Z
-SUMMARY:💬 マジで深夜にタバコを吸うだけ
-URL:https://www.youtube.com/watch?v=LsVCt5ycLy0
-DESCRIPTION:https://www.youtube.com/watch?v=LsVCt5ycLy0
 END:VEVENT
 END:VCALENDAR
