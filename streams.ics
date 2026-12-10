@@ -506,15 +506,4 @@ SUMMARY:💬 感想をしみじみ言う会
 URL:https://www.youtube.com/watch?v=aRxV4oIE8OM
 DESCRIPTION:https://www.youtube.com/watch?v=aRxV4oIE8OM
 END:VEVENT
-BEGIN:VEVENT
-UID:IBXtxc9Jdr4@ittetsu-diary
-DTSTAMP:20261011T131444Z
-DTSTART:20261011T131444Z
-DTEND:20261011T145938Z
-SUMMARY:🎮 【タンポポは耐える。】ダンデライオンのラ
- イオンの部分を見せる
-URL:https://www.youtube.com/watch?v=IBXtxc9Jdr4
-DESCRIPTION:🎮 タンポポは耐える。\nhttps://www.youtube.com/watch
- ?v=IBXtxc9Jdr4
-END:VEVENT
 END:VCALENDAR
