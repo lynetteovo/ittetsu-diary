@@ -12,8 +12,8 @@ BEGIN:VEVENT
 UID:34EQaCjqLhE@ittetsu-diary
 DTSTAMP:20261211T092855Z
 DTSTART:20261211T092855Z
-DTEND:20261211T112855Z
-SUMMARY:🔴 【PUKEY GODDESS SHOT TRICK】ここに名の通る飲兵衛
+DTEND:20261211T114211Z
+SUMMARY:🎮 【PUKEY GODDESS SHOT TRICK】ここに名の通る飲兵衛
  が居ると聞いたが…？※ネタバレ注意
 URL:https://www.youtube.com/watch?v=34EQaCjqLhE
 DESCRIPTION:🎮 PUKEY GODDESS SHOT TRICK\nhttps://www.youtube.com/watch?v=
@@ -507,14 +507,5 @@ SUMMARY:🕹️ 【STREET FIGHTER 6 】おまえはアルジュン？
 URL:https://www.youtube.com/watch?v=PwXA_eM06no
 DESCRIPTION:🎮 ストリートファイター6\nhttps://www.youtube.com/w
  atch?v=PwXA_eM06no
-END:VEVENT
-BEGIN:VEVENT
-UID:aRxV4oIE8OM@ittetsu-diary
-DTSTAMP:20261012T161206Z
-DTSTART:20261012T161206Z
-DTEND:20261012T175701Z
-SUMMARY:💬 感想をしみじみ言う会
-URL:https://www.youtube.com/watch?v=aRxV4oIE8OM
-DESCRIPTION:https://www.youtube.com/watch?v=aRxV4oIE8OM
 END:VEVENT
 END:VCALENDAR
