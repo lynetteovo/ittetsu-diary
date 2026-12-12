@@ -509,14 +509,4 @@ SUMMARY:🤝 【ゲストさんに聞いた10の質問】第43回 ゲスト
 URL:https://www.youtube.com/watch?v=Vumh1WZLh2Y
 DESCRIPTION:https://www.youtube.com/watch?v=Vumh1WZLh2Y
 END:VEVENT
-BEGIN:VEVENT
-UID:PwXA_eM06no@ittetsu-diary
-DTSTAMP:20261013T134408Z
-DTSTART:20261013T134408Z
-DTEND:20261013T162920Z
-SUMMARY:🕹️ 【STREET FIGHTER 6 】おまえはアルジュン？
-URL:https://www.youtube.com/watch?v=PwXA_eM06no
-DESCRIPTION:🎮 ストリートファイター6\nhttps://www.youtube.com/w
- atch?v=PwXA_eM06no
-END:VEVENT
 END:VCALENDAR
