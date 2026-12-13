@@ -9,6 +9,25 @@ X-APPLE-CALENDAR-COLOR:#8C4664
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 BEGIN:VEVENT
+UID:jgtzr70Acm8@ittetsu-diary
+DTSTAMP:20261221T105800Z
+DTSTART:20261221T105800Z
+DTEND:20261221T125800Z
+SUMMARY:🤝 佐伯イッテツ×板橋ザンギエフが挑む！イマー
+ シブ脱出ゲーム「スリナム刑務所 ―最後の脱出者―」 
+ / ニコニコ公式チャンネル
+URL:https://www.youtube.com/watch?v=jgtzr70Acm8
+DESCRIPTION:🎮 スリナム刑務所 - 最後の脱出者 -\nhttps://www.
+ youtube.com/watch?v=jgtzr70Acm8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:🤝 佐伯イッテツ×板橋ザンギエフが挑む！イ
+ マーシブ脱出ゲーム「スリナム刑務所 ―最後の脱出者
+ ―」 / ニコニコ公式チャンネル
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:UJlpeyyihcE@ittetsu-diary
 DTSTAMP:20261212T061507Z
 DTSTART:20261212T061507Z
