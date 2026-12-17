@@ -28,6 +28,23 @@ DESCRIPTION:🤝 佐伯イッテツ×板橋ザンギエフが挑む！イ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:P-WSE_ZEsbw@ittetsu-diary
+DTSTAMP:20261217T100000Z
+DTSTART:20261217T100000Z
+DTEND:20261217T120000Z
+SUMMARY:🕹️ 【DELTARUNE #02後半】館の地下にﾅﾆｶを 探し
+ に行きmass!
+URL:https://www.youtube.com/watch?v=P-WSE_ZEsbw
+DESCRIPTION:🎮 DELTARUNE 後半\nhttps://www.youtube.com/watch?v=P-WSE_ZE
+ sbw
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:🕹️ 【DELTARUNE #02後半】館の地下にﾅﾆｶを 
+ 探しに行きmass!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dZOInZ12sIQ@ittetsu-diary
 DTSTAMP:20261216T125916Z
 DTSTART:20261216T125916Z
@@ -534,15 +551,5 @@ SUMMARY:🕹️ 【ほぼ初見part01】真珠じゃなくてパール
 URL:https://www.youtube.com/watch?v=Oh3ZwqxeGYI
 DESCRIPTION:🎮 ポケットモンスター シャイニングパール\nh
  ttps://www.youtube.com/watch?v=Oh3ZwqxeGYI
-END:VEVENT
-BEGIN:VEVENT
-UID:LN-DrVdoA24@ittetsu-diary
-DTSTAMP:20261018T085908Z
-DTSTART:20261018T085908Z
-DTEND:20261018T114313Z
-SUMMARY:🤝 【同時視聴】MECHATU-A 1st LIVE “Over Drive!” #MECHAT
- UA_1stライブ / にじさんじ
-URL:https://www.youtube.com/watch?v=LN-DrVdoA24
-DESCRIPTION:https://www.youtube.com/watch?v=LN-DrVdoA24
 END:VEVENT
 END:VCALENDAR
