@@ -1,4 +1,4 @@
-{"updated":"2026-12-18T18:44:52.835Z","subs":{"unit":1000,"count":418000,"floor":418,"milestones":[{"n":413,"at":"2026-11-11T01:37:47.079Z"},{"n":414,"at":"2026-11-20T07:21:58.266Z"},{"n":415,"at":"2026-11-29T15:38:04.029Z"},{"n":416,"at":"2026-12-02T18:27:51.648Z"},{"n":417,"at":"2026-12-05T18:41:38.574Z"},{"n":418,"at":"2026-12-13T01:56:23.058Z"}]},"items":[
+{"updated":"2026-12-19T15:09:21.822Z","subs":{"unit":1000,"count":418000,"floor":418,"milestones":[{"n":413,"at":"2026-11-11T01:37:47.079Z"},{"n":414,"at":"2026-11-20T07:21:58.266Z"},{"n":415,"at":"2026-11-29T15:38:04.029Z"},{"n":416,"at":"2026-12-02T18:27:51.648Z"},{"n":417,"at":"2026-12-05T18:41:38.574Z"},{"n":418,"at":"2026-12-13T01:56:23.058Z"}]},"items":[
 {"id":"jgtzr70Acm8","start":"2026-12-21T10:55:00Z","end":"","status":"upcoming","title":"佐伯イッテツ×板橋ザンギエフが挑む！イマーシブ脱出ゲーム「スリナム刑務所 ―最後の脱出者―」","type":"collab","game":"スリナム刑務所 - 最後の脱出者 -","collab":"ニコニコ公式チャンネル","sk":"","ch":"ニコニコ公式チャンネル","ext":1},
 {"id":"imsGgAEC9M4","start":"2026-12-18T15:29:27Z","end":"2026-12-18T18:11:02Z","status":"none","title":"あなたのような最強になれますか…？","type":"zatsudan","collab":"","sk":"","ch":""},
 {"id":"P-WSE_ZEsbw","start":"2026-12-17T09:59:13Z","end":"2026-12-17T13:34:57Z","status":"none","title":"【DELTARUNE #02後半】館の地下にﾅﾆｶを 探しに行きmass!","type":"game_series","game":"DELTARUNE 後半","collab":"","sk":"DELTARUNE 後半","ch":""},
@@ -70,6 +70,5 @@
 {"id":"kZ6gpo22_hE","start":"2026-09-27T08:14:33Z","end":"2026-09-27T16:23:43Z","status":"none","title":"【アバタール・チューナー PART07】再起イッテツ ※ネタバレ注意","type":"game_series","game":"DIGITAL DEVIL SAGA ～アバタール・チューナー","collab":"","sk":"アバタール チューナー","ch":""},
 {"id":"zaR32Fze6Z0","start":"2026-09-25T10:59:54Z","end":"2026-09-25T12:05:04Z","status":"none","title":"時代はチルしながら知育","type":"zatsudan","collab":"","sk":"","ch":""},
 {"id":"iT2XRN1Jbno","start":"2026-09-24T10:29:02Z","end":"2026-09-24T15:18:47Z","status":"none","title":"【アバタール・チューナー PART06】ただいま！！ジャンクヤード！※ネタバレ注意","type":"game_series","game":"DIGITAL DEVIL SAGA ～アバタール・チューナー","collab":"","sk":"アバタール チューナー","ch":""},
-{"id":"36fY1RUbZOM","start":"2026-09-22T15:29:29Z","end":"2026-09-22T17:40:17Z","status":"none","title":"ねむねむ獅子","type":"zatsudan","collab":"","sk":"","ch":""},
-{"id":"mqKFosn1DxE","start":"2026-09-20T14:14:45Z","end":"2026-09-20T19:20:36Z","status":"none","title":"【Hell Wait】指とお別れ…？ククク…！なるか…！そんなこと…!!","type":"game_single","game":"Hell Wait","collab":"","sk":"","ch":""}
+{"id":"36fY1RUbZOM","start":"2026-09-22T15:29:29Z","end":"2026-09-22T17:40:17Z","status":"none","title":"ねむねむ獅子","type":"zatsudan","collab":"","sk":"","ch":""}
 ]}
