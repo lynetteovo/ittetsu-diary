@@ -10,22 +10,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 BEGIN:VEVENT
 UID:jgtzr70Acm8@ittetsu-diary
-DTSTAMP:20261221T105500Z
-DTSTART:20261221T105500Z
-DTEND:20261221T125500Z
+DTSTAMP:20261221T105007Z
+DTSTART:20261221T105007Z
+DTEND:20261221T124252Z
 SUMMARY:🤝 佐伯イッテツ×板橋ザンギエフが挑む！イマー
  シブ脱出ゲーム「スリナム刑務所 ―最後の脱出者―」 
  / ニコニコ公式チャンネル
 URL:https://www.youtube.com/watch?v=jgtzr70Acm8
 DESCRIPTION:🎮 スリナム刑務所 - 最後の脱出者 -\nhttps://www.
  youtube.com/watch?v=jgtzr70Acm8
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT10M
-DESCRIPTION:🤝 佐伯イッテツ×板橋ザンギエフが挑む！イ
- マーシブ脱出ゲーム「スリナム刑務所 ―最後の脱出者
- ―」 / ニコニコ公式チャンネル
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KJYKpuYXkqU@ittetsu-diary
@@ -511,15 +504,5 @@ SUMMARY:🤝 【キーボードパズル】配信者なら余裕！？バ
  ラバラになったキーボードを元に戻せ！ / 長尾 景
 URL:https://www.youtube.com/watch?v=Bq6tZZUGeHM
 DESCRIPTION:https://www.youtube.com/watch?v=Bq6tZZUGeHM
-END:VEVENT
-BEGIN:VEVENT
-UID:BvVG6ynULzE@ittetsu-diary
-DTSTAMP:20261022T105916Z
-DTSTART:20261022T105916Z
-DTEND:20261022T155025Z
-SUMMARY:🕹️ 【ほぼ初見part04】バイバイテッカニン
-URL:https://www.youtube.com/watch?v=BvVG6ynULzE
-DESCRIPTION:🎮 ポケットモンスター シャイニングパール\nh
- ttps://www.youtube.com/watch?v=BvVG6ynULzE
 END:VEVENT
 END:VCALENDAR
