@@ -1,4 +1,6 @@
-{"updated":"2026-12-23T16:40:03.054Z","subs":{"unit":1000,"count":418000,"floor":418,"milestones":[{"n":413,"at":"2026-11-11T01:37:47.079Z"},{"n":414,"at":"2026-11-20T07:21:58.266Z"},{"n":415,"at":"2026-11-29T15:38:04.029Z"},{"n":416,"at":"2026-12-02T18:27:51.648Z"},{"n":417,"at":"2026-12-05T18:41:38.574Z"},{"n":418,"at":"2026-12-13T01:56:23.058Z"}]},"items":[
+{"updated":"2026-12-24T13:40:03.988Z","subs":{"unit":1000,"count":418000,"floor":418,"milestones":[{"n":413,"at":"2026-11-11T01:37:47.079Z"},{"n":414,"at":"2026-11-20T07:21:58.266Z"},{"n":415,"at":"2026-11-29T15:38:04.029Z"},{"n":416,"at":"2026-12-02T18:27:51.648Z"},{"n":417,"at":"2026-12-05T18:41:38.574Z"},{"n":418,"at":"2026-12-13T01:56:23.058Z"}]},"items":[
+{"id":"_mbsWwuqK4M","start":"2026-12-24T13:24:53Z","end":"","status":"live","title":"【STREET FIGHTER 6 】サンタさんには昇竜拳が有効","type":"game_series","game":"ストリートファイター6","collab":"","sk":"","ch":""},
+{"id":"zcm7k2BbRos","start":"2026-12-24T11:30:59Z","end":"2026-12-24T12:53:33Z","status":"none","title":"【対談コラボ】さみぃさみぃセケンテイ","type":"collab","collab":"緋八マナ","sk":"","ch":""},
 {"id":"VtZGLoL-Rlg","start":"2026-12-23T11:00:09Z","end":"2026-12-23T12:14:25Z","status":"none","title":"【すごく】こたつと相性がいい配信","type":"collab","collab":"Oriens","sk":"","ch":"Oriens"},
 {"id":"QJI1nJpv0lk","start":"2026-12-22T15:57:48Z","end":"2026-12-22T18:15:43Z","status":"none","title":"【STREET FIGHTER 6 】ただいま～！アレクアレクアレク～！！","type":"game_series","game":"ストリートファイター6","collab":"","sk":"","ch":""},
 {"id":"jgtzr70Acm8","start":"2026-12-21T10:50:07Z","end":"2026-12-21T12:42:52Z","status":"none","title":"佐伯イッテツ×板橋ザンギエフが挑む！イマーシブ脱出ゲーム「スリナム刑務所 ―最後の脱出者―」","type":"collab","game":"スリナム刑務所 - 最後の脱出者 -","collab":"ニコニコ公式チャンネル","sk":"","ch":"ニコニコ公式チャンネル","ext":1},
@@ -70,6 +72,5 @@
 {"id":"w2GZFOcxlZA","start":"2026-09-30T13:26:35Z","end":"2026-09-30T19:01:30Z","status":"none","title":"【STREET FIGHTER 6 】GO！","type":"game_series","game":"ストリートファイター6","collab":"","sk":"","ch":""},
 {"id":"g4N922up14o","start":"2026-09-29T00:31:40Z","end":"2026-09-29T01:38:04Z","status":"none","title":"【STREET FIGHTER 6 】アケコン復帰！","type":"game_series","game":"ストリートファイター6","collab":"","sk":"","ch":""},
 {"id":"bFEUpGSK_jg","start":"2026-09-27T20:14:10Z","end":"2026-09-27T20:40:59Z","status":"none","title":"【アバタール・チューナー PART07・後編】大人をムキにさせるとこうなる ※ネタバレ注意","type":"game_series","game":"DIGITAL DEVIL SAGA ～アバタール・チューナー","collab":"","sk":"アバタール チューナー","ch":""},
-{"id":"kZ6gpo22_hE","start":"2026-09-27T08:14:33Z","end":"2026-09-27T16:23:43Z","status":"none","title":"【アバタール・チューナー PART07】再起イッテツ ※ネタバレ注意","type":"game_series","game":"DIGITAL DEVIL SAGA ～アバタール・チューナー","collab":"","sk":"アバタール チューナー","ch":""},
-{"id":"zaR32Fze6Z0","start":"2026-09-25T10:59:54Z","end":"2026-09-25T12:05:04Z","status":"none","title":"時代はチルしながら知育","type":"zatsudan","collab":"","sk":"","ch":""}
+{"id":"kZ6gpo22_hE","start":"2026-09-27T08:14:33Z","end":"2026-09-27T16:23:43Z","status":"none","title":"【アバタール・チューナー PART07】再起イッテツ ※ネタバレ注意","type":"game_series","game":"DIGITAL DEVIL SAGA ～アバタール・チューナー","collab":"","sk":"アバタール チューナー","ch":""}
 ]}
