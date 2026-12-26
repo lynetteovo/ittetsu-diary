@@ -12,8 +12,8 @@ BEGIN:VEVENT
 UID:xSz4TxT4V_U@ittetsu-diary
 DTSTAMP:20261226T105840Z
 DTSTART:20261226T105840Z
-DTEND:20261226T125840Z
-SUMMARY:🔴 【DELTARUNE #03】ここから先はマジで未知！
+DTEND:20261226T165711Z
+SUMMARY:🕹️ 【DELTARUNE #03】ここから先はマジで未知！
 URL:https://www.youtube.com/watch?v=xSz4TxT4V_U
 DESCRIPTION:🎮 DELTARUNE\nhttps://www.youtube.com/watch?v=xSz4TxT4V_U
 END:VEVENT
@@ -533,15 +533,5 @@ SUMMARY:🕹️ 【ほぼ初見part07 番外編】地元のポケモンと
 URL:https://www.youtube.com/watch?v=7EvhWJ73H3M
 DESCRIPTION:🎮 ポケットモンスター シャイニングパール\nh
  ttps://www.youtube.com/watch?v=7EvhWJ73H3M
-END:VEVENT
-BEGIN:VEVENT
-UID:Tym4kGjb4so@ittetsu-diary
-DTSTAMP:20261027T150010Z
-DTSTART:20261027T150010Z
-DTEND:20261027T153446Z
-SUMMARY:🤝 【覚めたしぐさで】にじさんじのB級バラエテ
- ィ（仮）＃ 122【熱く見ろ】 / にじさんじ
-URL:https://www.youtube.com/watch?v=Tym4kGjb4so
-DESCRIPTION:https://www.youtube.com/watch?v=Tym4kGjb4so
 END:VEVENT
 END:VCALENDAR
