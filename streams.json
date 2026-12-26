@@ -1,4 +1,5 @@
-{"updated":"2026-12-26T05:37:42.760Z","subs":{"unit":1000,"count":418000,"floor":418,"milestones":[{"n":413,"at":"2026-11-11T01:37:47.079Z"},{"n":414,"at":"2026-11-20T07:21:58.266Z"},{"n":415,"at":"2026-11-29T15:38:04.029Z"},{"n":416,"at":"2026-12-02T18:27:51.648Z"},{"n":417,"at":"2026-12-05T18:41:38.574Z"},{"n":418,"at":"2026-12-13T01:56:23.058Z"}]},"items":[
+{"updated":"2026-12-26T12:49:24.861Z","subs":{"unit":1000,"count":418000,"floor":418,"milestones":[{"n":413,"at":"2026-11-11T01:37:47.079Z"},{"n":414,"at":"2026-11-20T07:21:58.266Z"},{"n":415,"at":"2026-11-29T15:38:04.029Z"},{"n":416,"at":"2026-12-02T18:27:51.648Z"},{"n":417,"at":"2026-12-05T18:41:38.574Z"},{"n":418,"at":"2026-12-13T01:56:23.058Z"}]},"items":[
+{"id":"xSz4TxT4V_U","start":"2026-12-26T10:58:40Z","end":"","status":"live","title":"【DELTARUNE #03】ここから先はマジで未知！","type":"game_series","game":"DELTARUNE","collab":"","sk":"DELTARUNE","ch":""},
 {"id":"rtXCJAT6f7M","start":"2026-12-26T03:00:01Z","end":"2026-12-26T03:21:14.000Z","status":"none","title":"グッズ発売記念！これは誰が考えたお守り！？【1/1グッズ発売】","type":"collab","collab":"にじさんじ","sk":"","ch":"にじさんじ","ext":1},
 {"id":"ZHGE_l2rIR4","start":"2026-12-25T09:29:22Z","end":"2026-12-25T14:41:46Z","status":"none","title":"【モンスターハンター ダブルクロス】聖夜に人知れず戦う漢 ※ネタバレ注意","type":"game_single","game":"モンスターハンター ダブルクロス Nintendo Switch Ver.","collab":"","sk":"","ch":""},
 {"id":"_mbsWwuqK4M","start":"2026-12-24T13:24:53Z","end":"2026-12-24T16:38:23Z","status":"none","title":"【STREET FIGHTER 6 】サンタさんには昇竜拳が有効","type":"game_series","game":"ストリートファイター6","collab":"","sk":"","ch":""},
@@ -73,6 +74,5 @@
 {"id":"AXNU80gPCzw","start":"2026-10-01T11:28:57Z","end":"2026-10-01T13:23:14Z","status":"none","title":"【手積み麻雀】趣がいいんだよね趣が趣が","type":"game_single","game":"手積み麻雀","collab":"","sk":"","ch":""},
 {"id":"w2GZFOcxlZA","start":"2026-09-30T13:26:35Z","end":"2026-09-30T19:01:30Z","status":"none","title":"【STREET FIGHTER 6 】GO！","type":"game_series","game":"ストリートファイター6","collab":"","sk":"","ch":""},
 {"id":"g4N922up14o","start":"2026-09-29T00:31:40Z","end":"2026-09-29T01:38:04Z","status":"none","title":"【STREET FIGHTER 6 】アケコン復帰！","type":"game_series","game":"ストリートファイター6","collab":"","sk":"","ch":""},
-{"id":"bFEUpGSK_jg","start":"2026-09-27T20:14:10Z","end":"2026-09-27T20:40:59Z","status":"none","title":"【アバタール・チューナー PART07・後編】大人をムキにさせるとこうなる ※ネタバレ注意","type":"game_series","game":"DIGITAL DEVIL SAGA ～アバタール・チューナー","collab":"","sk":"アバタール チューナー","ch":""},
-{"id":"kZ6gpo22_hE","start":"2026-09-27T08:14:33Z","end":"2026-09-27T16:23:43Z","status":"none","title":"【アバタール・チューナー PART07】再起イッテツ ※ネタバレ注意","type":"game_series","game":"DIGITAL DEVIL SAGA ～アバタール・チューナー","collab":"","sk":"アバタール チューナー","ch":""}
+{"id":"bFEUpGSK_jg","start":"2026-09-27T20:14:10Z","end":"2026-09-27T20:40:59Z","status":"none","title":"【アバタール・チューナー PART07・後編】大人をムキにさせるとこうなる ※ネタバレ注意","type":"game_series","game":"DIGITAL DEVIL SAGA ～アバタール・チューナー","collab":"","sk":"アバタール チューナー","ch":""}
 ]}

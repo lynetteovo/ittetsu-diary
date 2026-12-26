@@ -9,6 +9,15 @@ X-APPLE-CALENDAR-COLOR:#8C4664
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 BEGIN:VEVENT
+UID:xSz4TxT4V_U@ittetsu-diary
+DTSTAMP:20261226T105840Z
+DTSTART:20261226T105840Z
+DTEND:20261226T125840Z
+SUMMARY:🔴 【DELTARUNE #03】ここから先はマジで未知！
+URL:https://www.youtube.com/watch?v=xSz4TxT4V_U
+DESCRIPTION:🎮 DELTARUNE\nhttps://www.youtube.com/watch?v=xSz4TxT4V_U
+END:VEVENT
+BEGIN:VEVENT
 UID:rtXCJAT6f7M@ittetsu-diary
 DTSTAMP:20261226T030001Z
 DTSTART:20261226T030001Z
@@ -534,16 +543,5 @@ SUMMARY:🤝 【覚めたしぐさで】にじさんじのB級バラエテ
  ィ（仮）＃ 122【熱く見ろ】 / にじさんじ
 URL:https://www.youtube.com/watch?v=Tym4kGjb4so
 DESCRIPTION:https://www.youtube.com/watch?v=Tym4kGjb4so
-END:VEVENT
-BEGIN:VEVENT
-UID:XjG-jX3EHwA@ittetsu-diary
-DTSTAMP:20261027T112958Z
-DTSTART:20261027T112958Z
-DTEND:20261027T181128Z
-SUMMARY:🕹️ 【ほぼ初見part06】意気揚々？いや、いっき
- 揚々！！
-URL:https://www.youtube.com/watch?v=XjG-jX3EHwA
-DESCRIPTION:🎮 ポケットモンスター シャイニングパール\nh
- ttps://www.youtube.com/watch?v=XjG-jX3EHwA
 END:VEVENT
 END:VCALENDAR
