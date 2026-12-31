@@ -28,6 +28,15 @@ URL:https://www.youtube.com/watch?v=fRmthMU_eaE
 DESCRIPTION:https://www.youtube.com/watch?v=fRmthMU_eaE
 END:VEVENT
 BEGIN:VEVENT
+UID:BWpjj4fbIGg@ittetsu-diary
+DTSTAMP:20261228T110011Z
+DTSTART:20261228T110011Z
+DTEND:20261228T111011Z
+SUMMARY:🤝 【合唱cover】 シルエット / 加賀美 ハヤト
+URL:https://www.youtube.com/watch?v=BWpjj4fbIGg
+DESCRIPTION:🎮 合唱cover\nhttps://www.youtube.com/watch?v=BWpjj4fbIGg
+END:VEVENT
+BEGIN:VEVENT
 UID:F081eViaPNY@ittetsu-diary
 DTSTAMP:20261227T121454Z
 DTSTART:20261227T121454Z
