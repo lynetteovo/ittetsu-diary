@@ -3557,11 +3557,16 @@ function repStats(range){
   return r;}
 const flap=(label,text)=>`<button class="fnote rv" type="button"><span class="fa">${text}</span><span class="fq"><i class="tape mk"></i><em>${label}</em><small>めくる</small></span></button>`;
 const bars=(arr,labels,hot)=>{const mx=Math.max(1,...arr);return `<div class="rbars rv">${arr.map((n,i)=>`<div class="${i===hot?'hot':''}"><span>${labels[i]}</span><i style="--w:${(n/mx*100).toFixed(1)}%"></i><b>${n}</b></div>`).join('')}</div>`;};
+let sumPicked=false;
 renderSum=function(){
   const tr=$('#sumTrack');$$('#sumSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===sumRange));
-  if(!archTried||ARCH===null){tr.innerHTML=card('c-empty',`<p class="s-note">レポートを作っています…</p>`);$('#sumDots').innerHTML='';loadArchive().then(()=>{if(curView==='sum')renderSum();});return;}
-  const r=repStats(sumRange),d=r.d;PH=[];
-  if(!r.n&&!d.tot){tr.innerHTML=card('c-cover c-empty',`${rangeTicket(r)}<p class="s-note">この期間の記録はまだありません</p>`);$('#sumDots').innerHTML='';bindRange();return;}
+  if(!archTried||ARCH===null){tr.innerHTML=card('c-empty',`<p class="s-note">レポートを作っています…</p>`);$('#sumDots').innerHTML='';if(sumIO)sumIO.disconnect();bookGo(0,true);loadArchive().then(()=>{if(curView==='sum')renderSum();});return;}
+  let r=repStats(sumRange),d=r.d;PH=[];
+  if(!r.n&&!d.tot&&!sumPicked){const hit=sumYears().find(y=>{const t=repStats(y);return t.n||t.d.tot;});if(hit){sumRange=hit;r=repStats(sumRange);d=r.d;}}
+  if(!r.n&&!d.tot){tr.innerHTML=card('c-cover c-empty',`${rangeTicket(r)}<p class="s-note">この期間の記録はまだありません</p>`);
+    $$('#sumTrack .scard').forEach(c=>{const sp=c.querySelector('.spage'),w=document.createElement('div');w.className='sturn';c.insertBefore(w,sp);w.appendChild(sp);
+      w.insertAdjacentHTML('afterbegin',`<i class="tape mk sc-tape" aria-hidden="true"></i>`);});
+    $('#sumDots').innerHTML='';bindRange();if(sumIO)sumIO.disconnect();bookGo(0,true);return;}
   const md=k=>{if(!k)return'';const [y,m,dd]=k.split('-').map(Number);return `${y}年${m}月${dd}日`;};
   const pct=r.inDiary?Math.round(r.w/r.inDiary*100):0,hours=Math.round(r.min/60),avg=r.nDur?r.min/r.nDur:0;
   const games=top(r.games,5),collabs=top(r.collab,6),stks=top(d.stk,6);
@@ -3682,9 +3687,9 @@ function heatSVG(r,d){const Y=heatYear(r),j1=new Date(Y,0,1),off=j1.getDay(),n=(
   return `<svg viewBox="0 0 ${(54*P).toFixed(0)} ${(10+7*P).toFixed(0)}" aria-hidden="true">${mon}${s}</svg>`;}
 /* the cover ticket is the period switch: this year → earlier years → all time → this year */
 sumRange=nowY();
-function sumYears(){const ys=new Set([nowY()]);(ARCH||[]).forEach(a=>ys.add(+String(a.start).slice(0,4)));allItems().forEach(x=>ys.add(+x.k.slice(0,4)));return [...ys].filter(Boolean).sort((a,b)=>b-a);}
+function sumYears(){const ys=new Set([nowY()]);(ARCH||[]).forEach(a=>{const t=Date.parse(a.start);if(!isNaN(t))ys.add(new Date(t).getFullYear());});allItems().forEach(x=>ys.add(+x.k.slice(0,4)));return [...ys].filter(Boolean).sort((a,b)=>b-a);}
 function rangeTicket(r){return `<button type="button" class="ticket rv sum-range" style="--r:-3deg" aria-label="期間を切り替える（いま：${sumRange==='all'?'ぜんぶ':sumRange+'年'}）">${sumRange==='all'?'ALL TIME':sumRange+' / YEAR'}<small>${r.first?`${kd(r.first)} — ${kd(r.last)}`:'&nbsp;'}</small></button>`;}
-function bindRange(){const b=$('#sumTrack .sum-range');if(!b)return;b.onclick=()=>{const L=[...sumYears(),'all'],i=L.indexOf(sumRange);sumRange=L[(i+1)%L.length];
+function bindRange(){const b=$('#sumTrack .sum-range');if(!b)return;b.onclick=()=>{sumPicked=true;const L=[...sumYears(),'all'],i=L.indexOf(sumRange);sumRange=L[(i+1)%L.length];
   if(!RM())b.animate([{transform:'rotate(-3deg)'},{transform:'rotate(4deg) scale(.96)'},{transform:'rotate(-3deg)'}],{duration:380,easing:SP});setTimeout(renderSum,RM()?0:160);};}
 
 /* ---- the stream slip is torn off along its right side: an irregular edge with a white fibrous core ---- */
