@@ -560,14 +560,4 @@ SUMMARY:💬 GOOD MORNING EVERYONE
 URL:https://www.youtube.com/watch?v=cygMuKzgPmA
 DESCRIPTION:https://www.youtube.com/watch?v=cygMuKzgPmA
 END:VEVENT
-BEGIN:VEVENT
-UID:dWzErNkh8Ns@ittetsu-diary
-DTSTAMP:20261103T100011Z
-DTSTART:20261103T100011Z
-DTEND:20261103T110507Z
-SUMMARY:💬 【雑談】酒が弱い奴でも楽しめる、此処は居
- 水屋
-URL:https://www.youtube.com/watch?v=dWzErNkh8Ns
-DESCRIPTION:https://www.youtube.com/watch?v=dWzErNkh8Ns
-END:VEVENT
 END:VCALENDAR

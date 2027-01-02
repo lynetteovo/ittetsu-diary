@@ -1,4 +1,4 @@
-{"updated":"2027-01-01T20:37:53.343Z","subs":{"unit":1000,"count":419000,"floor":419,"milestones":[{"n":413,"at":"2026-11-11T01:37:47.079Z"},{"n":414,"at":"2026-11-20T07:21:58.266Z"},{"n":415,"at":"2026-11-29T15:38:04.029Z"},{"n":416,"at":"2026-12-02T18:27:51.648Z"},{"n":417,"at":"2026-12-05T18:41:38.574Z"},{"n":418,"at":"2026-12-13T01:56:23.058Z"},{"n":419,"at":"2026-12-29T17:51:09.893Z"}]},"items":[
+{"updated":"2027-01-02T11:16:30.914Z","subs":{"unit":1000,"count":419000,"floor":419,"milestones":[{"n":413,"at":"2026-11-11T01:37:47.079Z"},{"n":414,"at":"2026-11-20T07:21:58.266Z"},{"n":415,"at":"2026-11-29T15:38:04.029Z"},{"n":416,"at":"2026-12-02T18:27:51.648Z"},{"n":417,"at":"2026-12-05T18:41:38.574Z"},{"n":418,"at":"2026-12-13T01:56:23.058Z"},{"n":419,"at":"2026-12-29T17:51:09.893Z"}]},"items":[
 {"id":"TsazfdHHrCo","start":"2026-12-31T08:29:32Z","end":"2026-12-31T10:12:32Z","status":"none","title":"【振り返り】ｺﾝｺﾞﾄﾓﾖﾛｼｸ","type":"zatsudan","collab":"","sk":"","ch":""},
 {"id":"AOoujWPx6fM","start":"2026-12-30T10:59:33Z","end":"2026-12-30T18:08:04Z","status":"none","title":"【DELTARUNE #05】デルタの神様この騎士でしょうか？","type":"game_series","game":"DELTARUNE","collab":"","sk":"DELTARUNE","ch":""},
 {"id":"fRmthMU_eaE","start":"2026-12-28T23:14:33Z","end":"2026-12-29T03:12:24Z","status":"none","title":"俺もそっち側に立たせてくれ!!!!","type":"zatsudan","collab":"","sk":"","ch":""},
@@ -72,6 +72,5 @@
 {"id":"IBXtxc9Jdr4","start":"2026-10-11T13:14:44Z","end":"2026-10-11T14:59:38Z","status":"none","title":"【タンポポは耐える。】ダンデライオンのライオンの部分を見せる","type":"game_single","game":"タンポポは耐える。","collab":"","sk":"","ch":""},
 {"id":"LsVCt5ycLy0","start":"2026-10-10T14:28:53Z","end":"2026-10-10T14:49:50Z","status":"none","title":"マジで深夜にタバコを吸うだけ","type":"zatsudan","collab":"","sk":"","ch":""},
 {"id":"ay9bt4V5Vzo","start":"2026-10-07T17:58:18Z","end":"2026-10-07T20:31:52Z","status":"none","title":"深夜にタバコを吸うだけ","type":"zatsudan","collab":"","sk":"","ch":""},
-{"id":"zTOp6ffRvco","start":"2026-10-06T11:00:00Z","end":"2026-10-06T12:09:08Z","status":"none","title":"同期に好きなゲームをオススメしたい！","type":"collab","collab":"宇佐美リト","sk":"","ch":""},
-{"id":"r-ShqYx-Zmc","start":"2026-10-04T11:00:42Z","end":"2026-10-04T14:30:24Z","status":"none","title":"【アバタール・チューナー PART08】本編再始動だ…な！ ※ネタバレ注意","type":"game_series","game":"DIGITAL DEVIL SAGA ～アバタール・チューナー","collab":"","sk":"アバタール チューナー","ch":""}
+{"id":"zTOp6ffRvco","start":"2026-10-06T11:00:00Z","end":"2026-10-06T12:09:08Z","status":"none","title":"同期に好きなゲームをオススメしたい！","type":"collab","collab":"宇佐美リト","sk":"","ch":""}
 ]}
